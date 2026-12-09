@@ -51,7 +51,7 @@ uma forma diferente de ir ao mercado.
 
 ## Organograma
 
-O organograma abaixo segue boas práticas comuns: hierarquia clara de cima para baixo, responsabilidades agrupadas por área e uma descrição curta dentro de cada cartão de papel. No estágio atual da OGS tech, **Odenir Gomes** lidera as áreas de Liderança, Tecnologia e Produto, enquanto **Rosana Pinto** lidera as áreas Comercial e de Operações — com **Marketing** liderado por **Synue Cunioci**.
+O organograma abaixo segue boas práticas comuns: hierarquia clara de cima para baixo, responsabilidades agrupadas por área e uma descrição curta dentro de cada cartão de papel. No estágio atual da OGS tech, **Odenir Gomes** lidera as áreas de Liderança, Tecnologia e Produto, enquanto **Rosana Pinto** lidera as áreas Comercial e de Operações.
 
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 55, "rankSpacing": 95, "diagramPadding": 28, "useMaxWidth": true}}}%%
@@ -60,18 +60,18 @@ flowchart TB
     CEO["Odenir Gomes<br/>Fundador & CEO<br/>Estratégia, produto, entrega e crescimento"]
 
     CEO --> TECH["Head de Tecnologia<br/>Arquitetura, engenharia e plataforma<br/>Odenir Gomes"]
-    CEO --> PRODUCT["Head de Produto<br/>Roadmap, discovery e priorização<br/>Synue Cunioci"]
+    CEO --> PRODUCT["Head de Produto<br/>Roadmap, discovery e priorização<br/>Odenir Gomes"]
     CEO --> BUSINESS["Head Comercial<br/>Vendas, parcerias e posicionamento<br/>Rosana Pinto"]
     CEO --> OPS["Head de Operações<br/>Fluxo de entrega, atendimento e continuidade<br/>Rosana Pinto"]
 
     TECH --> SDE["Desenvolvimento de Software<br/>Entrega de features e qualidade de código<br/>Odenir Gomes"]
     TECH --> DEVOPS["DevOps / Infraestrutura<br/>Cloud, deploy e confiabilidade<br/>Odenir Gomes"]
 
-    PRODUCT --> PM["Gestão de Produto<br/>Requisitos, validação e planejamento<br/>Synue Cunioci"]
-    PRODUCT --> DESIGN["Design / UX<br/>Usabilidade, interfaces e consistência<br/>Synue Cunioci"]
+    PRODUCT --> PM["Gestão de Produto<br/>Requisitos, validação e planejamento<br/>Odenir Gomes"]
+    PRODUCT --> DESIGN["Design / UX<br/>Usabilidade, interfaces e consistência<br/>Odenir Gomes"]
 
     BUSINESS --> SALES["Vendas<br/>Prospecção, propostas e fechamento<br/>Rosana Pinto"]
-    BUSINESS --> MKT["Marketing<br/>Conteúdo, branding e presença digital<br/>Synue Cunioci"]
+    BUSINESS --> MKT["Marketing<br/>Conteúdo, branding e presença digital<br/>Rosana Pinto"]
 
     OPS --> CS["Customer Success<br/>Onboarding, adoção e retenção<br/>Rosana Pinto"]
     OPS --> SUPPORT["Suporte<br/>Chamados, triagem e continuidade do serviço<br/>Rosana Pinto"]
@@ -94,7 +94,7 @@ flowchart TB
 
 ## Papéis e Responsabilidades Atuais
 
-> No estágio atual da OGS tech, os papéis de Liderança, Tecnologia e Produto são ocupados por **Odenir Gomes**, enquanto os papéis Comercial e de Operações são ocupados por **Rosana Pinto** — exceto **Marketing**, liderado por **Synue Cunioci**.
+> No estágio atual da OGS tech, os papéis de Liderança, Tecnologia e Produto são ocupados por **Odenir Gomes**, enquanto os papéis Comercial e de Operações são ocupados por **Rosana Pinto**.
 
 | Área | Papel | Descrição | Colaborador atual |
 |---|---|---|---|
@@ -102,12 +102,12 @@ flowchart TB
 | Tecnologia | Head de Tecnologia | Cuida de arquitetura, qualidade de engenharia, infraestrutura e decisões técnicas. | Odenir Gomes |
 | Tecnologia | Desenvolvimento de Software | Constrói e mantém os produtos e serviços core da empresa. | Odenir Gomes |
 | Tecnologia | DevOps / Infraestrutura | Cuida do setup de cloud, do fluxo de deploy e da confiabilidade operacional. | Odenir Gomes |
-| Produto | Head de Produto | Define as prioridades do roadmap e alinha a entrega às necessidades do cliente. | Synue Cunioci |
-| Produto | Gestão de Produto | Organiza requisitos, validação e prioridades de execução. | Synue Cunioci |
-| Produto | Design / UX | Melhora usabilidade, interfaces e consistência visual. | Synue Cunioci |
+| Produto | Head de Produto | Define as prioridades do roadmap e alinha a entrega às necessidades do cliente. | Odenir Gomes |
+| Produto | Gestão de Produto | Organiza requisitos, validação e prioridades de execução. | Odenir Gomes |
+| Produto | Design / UX | Melhora usabilidade, interfaces e consistência visual. | Odenir Gomes |
 | Comercial | Head Comercial | Lidera parcerias, propostas e esforços de geração de receita. | Rosana Pinto |
 | Comercial | Vendas | Qualifica oportunidades, conduz conversas e fecha negócios. | Rosana Pinto |
-| Comercial | Marketing | Fortalece o posicionamento por meio de conteúdo e presença digital. | Synue Cunioci |
+| Comercial | Marketing | Fortalece o posicionamento por meio de conteúdo e presença digital. | Rosana Pinto |
 | Operações | Head de Operações | Coordena o fluxo de entrega, as rotinas internas e a continuidade do serviço. | Rosana Pinto |
 | Operações | Customer Success | Apoia onboarding, adoção e valor de longo prazo para o cliente. | Rosana Pinto |
 | Operações | Suporte | Recebe solicitações, faz triagem de problemas e coordena respostas. | Rosana Pinto |

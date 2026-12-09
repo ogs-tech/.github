@@ -51,7 +51,7 @@ different way of going to market.
 
 ## Organizational Chart
 
-The chart below follows common organizational chart best practices: a clear top-down hierarchy, grouped responsibilities by area, and a short description inside each role card. At OGS tech's current stage, **Odenir Gomes** leads the Leadership, Technology, and Product areas, while **Rosana Pinto** leads the Commercial and Operations areas — with **Marketing** led by **Synue Cunioci**.
+The chart below follows common organizational chart best practices: a clear top-down hierarchy, grouped responsibilities by area, and a short description inside each role card. At OGS tech's current stage, **Odenir Gomes** leads the Leadership, Technology, and Product areas, while **Rosana Pinto** leads the Commercial and Operations areas.
 
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 55, "rankSpacing": 95, "diagramPadding": 28, "useMaxWidth": true}}}%%
@@ -71,7 +71,7 @@ flowchart TB
     PRODUCT --> DESIGN["Design / UX<br/>Usability, interfaces, and consistency<br/>Odenir Gomes"]
 
     BUSINESS --> SALES["Sales<br/>Prospecting, proposals, and closing<br/>Rosana Pinto"]
-    BUSINESS --> MKT["Marketing<br/>Content, branding, and digital presence<br/>Odenir Gomes"]
+    BUSINESS --> MKT["Marketing<br/>Content, branding, and digital presence<br/>Rosana Pinto"]
 
     OPS --> CS["Customer Success<br/>Onboarding, adoption, and retention<br/>Rosana Pinto"]
     OPS --> SUPPORT["Support<br/>Issues, triage, and service continuity<br/>Rosana Pinto"]
@@ -94,7 +94,7 @@ flowchart TB
 
 ## Current Roles and Responsibilities
 
-> At the current stage of OGS tech, the Leadership, Technology, and Product roles are currently occupied by **Odenir Gomes**, while the Commercial and Operations roles are occupied by **Rosana Pinto** — except **Marketing**, which is led by **Synue Cunioci**.
+> At the current stage of OGS tech, the Leadership, Technology, and Product roles are currently occupied by **Odenir Gomes**, while the Commercial and Operations roles are occupied by **Rosana Pinto**.
 
 | Area | Role | Description | Current Collaborator |
 |---|---|---|---|
@@ -107,7 +107,7 @@ flowchart TB
 | Product | Design / UX | Improves usability, interfaces, and visual consistency. | Odenir Gomes |
 | Commercial | Head of Commercial | Leads partnerships, proposals, and revenue generation efforts. | Rosana Pinto |
 | Commercial | Sales | Qualifies opportunities, runs conversations, and closes deals. | Rosana Pinto |
-| Commercial | Marketing | Strengthens positioning through content and digital presence. | Odenir Gomes |
+| Commercial | Marketing | Strengthens positioning through content and digital presence. | Rosana Pinto |
 | Operations | Head of Operations | Coordinates delivery flow, internal routines, and service continuity. | Rosana Pinto |
 | Operations | Customer Success | Supports onboarding, adoption, and long-term customer value. | Rosana Pinto |
 | Operations | Support | Receives requests, triages issues, and coordinates responses. | Rosana Pinto |
