@@ -8,17 +8,20 @@
 | Term | Meaning |
 |---|---|
 | **OGS tech** | Brand name of **Odenir Gomes Solutions** (CNPJ 54.705.657/0001-83), São Paulo/SP. |
-| **OGS Partners** | Premium, bespoke engagement brand. Engineering + Support. `useogs.com/partners`. |
-| **OGS Studio** | Scalable brand that packages and sells products. `useogs.com/studio`. |
-| **OGS Engine** | The "machine room" — builds the core technology and executes Partners' projects. |
-| **Press** | The CMS core (engine) that becomes the **OGS Studio Press** product. Repo: `studio-press-cli`. |
+| **Community** | Vertical "use and contribute": open tools you install and run yourself (Press OSS door, Agent AI, Superset AI). |
+| **Enterprise** | Vertical "hire it ready": packaged products with support (Press Cloud, Co., Royale IQ). |
+| **Partner** | Vertical "build together": bespoke apps and support, hosted and maintained by OGS (Alephee, Noordhen). |
+| **Catalog** | Tool across all verticals: prices and order builder, with the summary sent on WhatsApp. `useogs.com/catalog`. |
+| **Console** | Tool across all verticals: follow sites and orders, from idea to delivery. `console.useogs.com`. |
+| **AIR IDE** | Tool across all verticals: the IDE built to work with AI from the ground up. Open source, `ogs-tech/air-ide`. |
+| **Press** | The CMS core: open-source door in Community, productized in Enterprise (Cloud and Co. doors). Repo: `studio-press-cli`. |
 | **Three doors (Press)** | Open Source (devs, self-host) · Cloud (agencies, managed) · Co. (SMBs, done-for-you). |
-| **OGS Studio Co.** | Done-for-you IT services for SMBs; operates the Press on clients' behalf. |
-| **Agent AI** | The AI core (engine) that becomes the **Royale IQ** app. Repo: `royale-agent-ai-app`. |
+| **Co.** | Done-for-you IT services for SMBs; operates the Press on clients' behalf (Enterprise). |
+| **Agent AI** | The AI core (Community) that becomes the **Royale IQ** app. Repo: `royale-agent-ai-app`. |
 | **Royale IQ** | AI coach for Clash Royale players; pro bono, influencers niche. |
-| **Superset AI** | Internal desktop tool that helps the team use Claude. Repo: `superset-ai-app`. |
-| **Alephee** | Marketplace integration platform; the Engineering partner under OGS Partners. |
-| **Noordhen** | Custom operations platform for Noordhen Brasil; the Support partner under OGS Partners. |
+| **Superset AI** | Claude-tooling desktop apps that help people use Claude and its adaptations (Community; not a sold product). Repo: `superset-ai-app`. |
+| **Alephee** | Marketplace integration platform; the Engineering service under the Partner vertical. |
+| **Noordhen** | Custom operations platform for Noordhen Brasil; the Support service under the Partner vertical. |
 | **Diátaxis** | Documentation framework with four quadrants: Tutorials, How-to, Reference, Explanation. |
 | **Guia de Marca** | Ed. 03 — the source for the brand identity. [Live brand book](https://dx05qx18l5va6.cloudfront.net/ogs-tech/brand/) · see [Brand](../brand/). |
 | **O Avião (the plane)** | The brand symbol — a solid paper plane climbing at ~28°: indigo body, amber wing. See [Visual Identity](../brand/visual-identity.md). |
