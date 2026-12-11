@@ -15,17 +15,18 @@ This is the **OGS tech** GitHub organization's special `.github` repository. It 
 |---|---|
 | `profile/README.md` | Public org profile — visible to everyone on GitHub |
 | `README.md` | Repo description and roadmap |
-| `docs/` | Org-wide documentation hub — brand umbrella + Diátaxis per product (see below) |
+| `docs/` | Org-wide documentation hub — verticals + Diátaxis per product (see below) |
 
 ## Documentation Hub (`docs/`)
 
-`docs/` is the organization-wide documentation, organized by the **brand umbrella**, not by folder:
+`docs/` is the organization-wide documentation, organized by the **three verticals**, not by folder:
 
 - **`docs/explanation/`** — the umbrella itself: [`brand-architecture.md`](docs/explanation/brand-architecture.md), `how-it-connects.md`, `glossary.md`
 - **`docs/brand/`** — brand identity from the Guia de Marca, Ed. 03: `company.md` (mission/vision/values), `visual-identity.md` (logo, color, type)
-- **`docs/partners/`** — OGS Partners (Alephee, Noordhen)
-- **`docs/studio/`** — OGS Studio (Press, Co., Royale IQ)
-- **`docs/engine/`** — OGS Engine (Press CMS core, Agent AI, Superset AI)
+- **`docs/community/`** — Community, "use and contribute" (Press OSS door, Agent AI, Superset AI)
+- **`docs/enterprise/`** — Enterprise, "hire it ready" (Press, Press Cloud, Co., Royale IQ)
+- **`docs/partner/`** — Partner, "build together" (Alephee, Noordhen)
+- **Tools across verticals** — Catalog (`useogs.com/catalog`), Console (`console.useogs.com`) and AIR IDE (`ogs-tech/air-ide`, open source)
 
 Each product is a **single `README.md`** that frames the product in the umbrella and links out to
 its repo. The hub deliberately does **not** carry per-product Diátaxis quadrants
@@ -34,14 +35,14 @@ and would only be duplicated here. The four quadrants live inside the repos, not
 Conventions:
 
 - **Language: English.** (`README.pt-BR.md` translates the main hub pages.)
-- **One home per codebase:** Engine holds the *technical* framing; Studio holds the *product / GTM* framing; they cross-link instead of duplicating.
+- **One home per codebase:** Community holds the *technical / open* framing; Enterprise holds the *product / GTM* framing; they cross-link instead of duplicating.
 - **Link, don't duplicate:** detailed docs (tutorials, how-to, reference, architecture) live in
   each repo (e.g. `alephee/docs/`, `noordhen/docs/`, `studio-press-cli`). The product page links
   to them — it does not copy them.
-- **What does live here:** `docs/brand/` (identity) and `docs/explanation/` (the cross-brand
-  umbrella) — both genuinely org-wide and not duplicated in any repo.
+- **What does live here:** `docs/brand/` (identity) and `docs/explanation/` (the cross-vertical
+  model) — both genuinely org-wide and not duplicated in any repo.
 - **`_legacy/` is intentionally not documented.**
-- When adding a new project, place it under its brand as a single framing `README.md` that links to its repo.
+- When adding a new project, place it under its vertical as a single framing `README.md` that links to its repo.
 
 ## Guidelines
 

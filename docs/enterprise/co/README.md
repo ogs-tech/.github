@@ -1,14 +1,14 @@
-# OGS Studio Co.
+# Co.
 
 <!-- nav -->
-[Docs](../../) › [OGS Studio](../) › Co.
+[Docs](../../) › [Enterprise](../) › Co.
 
 > **Done-for-you IT services** for Brazilian SMBs — operates the [Press](../press/) on clients' behalf.
 
-Studio Co. is the managed-services arm: instead of selling software for clients to run, OGS runs
-it for them. It is the **Co.** door of the Press, and the primary revenue segment of OGS Studio.
+Co. is the managed-services arm: instead of selling software for clients to run, OGS runs
+it for them. It is the **Co.** door of the Press, and the primary revenue segment of Enterprise.
 
-- **Brand:** OGS Studio
+- **Vertical:** Enterprise
 - **Nature:** service offering (no dedicated code repository — it operates existing products)
 
 ## Segments
@@ -27,4 +27,4 @@ See [Brand Architecture](../../explanation/brand-architecture.md) for how Co. fi
 
 ---
 
-↑ [OGS Studio](../) · [Docs Hub](../../)
+↑ [Enterprise](../) · [Docs Hub](../../)

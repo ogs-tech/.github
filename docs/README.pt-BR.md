@@ -5,14 +5,14 @@
 > **Tecnologia que leva o seu negócio além.** · *Your business. Further. Future-Ready.*
 
 Este é o hub de documentação de toda a organização **OGS tech** (Odenir Gomes Solutions).
-Ele é organizado em torno do **guarda-chuva de marca** — como o negócio empacota, vende e opera.
+Ele é organizado em torno das **três verticais** — como se trabalha com a OGS: use e contribua, contrate pronto ou construa junto.
 A documentação detalhada de cada produto vive no seu repositório; este hub enquadra e aponta.
 
-- **Marca em primeiro lugar:** os docs são agrupados por marca (Partners, Studio, Engine), não por pasta.
+- **Vertical em primeiro lugar:** os docs são agrupados por vertical (Community, Enterprise, Partner), não por pasta.
 - **Aponte, não duplique:** os docs de produto (tutoriais, how-to, referência, arquitetura) vivem
   em cada repo. Este hub enquadra cada produto e aponta para eles — **não** os copia.
-- **Hub, não silo:** o que vive aqui é genuinamente org-wide — o guarda-chuva de marca, a
-  explicação entre marcas e uma página de enquadramento por produto.
+- **Hub, não silo:** o que vive aqui é genuinamente org-wide — o modelo de verticais, a
+  explicação entre verticais e uma página de enquadramento por produto.
 
 ---
 
@@ -21,59 +21,69 @@ A documentação detalhada de cada produto vive no seu repositório; este hub en
 ```
 OGS tech (Odenir Gomes Solutions)
 │
-├── OGS Partners ........... premium · sob medida · alta margem · useogs.com/partners
-│     ├── Engenharia ....... Alephee
-│     └── Suporte .......... Noordhen
+├── Community ... use e contribua · ferramentas abertas que você roda por conta própria
+│     ├── Press (porta open source) ... core do CMS, scaffolder
+│     ├── Agent AI .................... core de IA
+│     └── Superset AI ................. apps desktop de tooling do Claude
 │
-├── OGS Studio ............. escalável · empacota & vende · useogs.com/studio
-│     ├── Press ............ Open Source (devs · self-host) / Cloud (agências · gerenciado)
-│     ├── Co. ............. Serviços de TI para PMEs brasileiras (done-for-you, opera o Press)
-│     └── Royale IQ ........ nicho de influencers · pro bono
+├── Enterprise .. contrate pronto · produtos empacotados, com suporte
+│     ├── Press Cloud ... Press SaaS gerenciado e multi-tenant
+│     ├── Co. ........... serviços de TI done-for-you para PMEs brasileiras (opera o Press)
+│     └── Royale IQ ..... nicho de influencers · pro bono
 │
-└── OGS Engine ............ a sala de máquinas · constrói a tecnologia
-      ├── Press ........... core do CMS → vira o OGS Studio Press
-      ├── Agent AI ........ core de IA   → vira o app Royale IQ
-      └── Superset AI ..... ferramenta desktop interna (ajuda o time a usar o Claude)
+├── Partner ..... construa junto · apps e suporte sob medida
+│     ├── Alephee ....... plataforma de integração com marketplaces
+│     └── Noordhen ...... plataforma de operações sob medida
+│
+└── Ferramentas em todas as verticais
+      ├── Catálogo ... preços e montagem de pedido (useogs.com/catalog)
+      ├── Console ... acompanhe sites e pedidos (console.useogs.com)
+      └── AIR IDE ... a IDE feita para IA, código aberto (ogs-tech/air-ide)
 ```
 
 Veja [Arquitetura de Marca](explanation/brand-architecture.md) para o quadro completo e
-[Como se conecta](explanation/how-it-connects.md) para o fluxo entre as marcas.
+[Como se conecta](explanation/how-it-connects.md) para o fluxo entre as verticais.
 Para a *identidade* de marca — missão, valores, logo, cor, tipografia — veja [Brand](brand/).
 
 ---
 
-## Navegue por marca
+## Navegue por vertical
 
-### 🤝 [OGS Partners](partners/) — *premium, sob medida*
+### ⚙️ [Community](community/) — *use e contribua*
+| Produto | O que é | Repo |
+|---|---|---|
+| [Press](community/press/) | Core do CMS, porta open source (scaffolder `@nis/create`) | [studio-press-cli ↗](https://github.com/ogs-tech/studio-press-cli) |
+| [Agent AI](community/agent-ai/) | Core de IA que move o Royale IQ | [royale-agent-ai-app ↗](https://github.com/ogs-tech/royale-agent-ai-app) |
+| [Superset AI](community/superset-ai/) | Apps desktop de tooling do Claude | [superset-ai-app ↗](https://github.com/ogs-tech/superset-ai-app) |
+
+### 🏭 [Enterprise](enterprise/) — *contrate pronto*
 | Produto | O que é | Docs |
 |---|---|---|
-| [Alephee](partners/alephee/) | Plataforma de integração com marketplaces (parceiro de engenharia) | [docs do repo ↗](https://github.com/ogs-tech/alephee/tree/main/docs) |
-| [Noordhen](partners/noordhen/) | Plataforma de operações personalizada da Noordhen Brasil (parceiro de suporte) | [docs do repo ↗](https://github.com/ogs-tech/noordhen/tree/main/docs) |
+| [Press](enterprise/press/) | Plataforma de sites de conteúdo — três portas sobre um engine | [produto](enterprise/press/) |
+| [Press Cloud](enterprise/press-cloud/) | Press SaaS gerenciado e multi-tenant (a porta Cloud) | [produto](enterprise/press-cloud/) |
+| [Co.](enterprise/co/) | Serviços de TI done-for-you para PMEs | [produto](enterprise/co/) |
+| [Royale IQ](enterprise/royale-iq/) | Coach com IA para jogadores de Clash Royale (pro bono) | [produto](enterprise/royale-iq/) |
 
-### 🏭 [OGS Studio](studio/) — *escalável, empacotado*
+### 🤝 [Partner](partner/) — *construa junto*
 | Produto | O que é | Docs |
 |---|---|---|
-| [Press](studio/press/) | Plataforma de sites de conteúdo — três portas sobre um engine | [produto](studio/press/) |
-| [Press Cloud](studio/press-cloud/) | Press SaaS gerenciado e multi-tenant (a porta Cloud) | [produto](studio/press-cloud/) |
-| [Co.](studio/co/) | Serviços de TI done-for-you para PMEs | [produto](studio/co/) |
-| [Royale IQ](studio/royale-iq/) | Coach com IA para jogadores de Clash Royale (pro bono) | [produto](studio/royale-iq/) |
+| [Alephee](partner/alephee/) | Plataforma de integração com marketplaces (parceiro de engenharia) | [docs do repo ↗](https://github.com/ogs-tech/alephee/tree/main/docs) |
+| [Noordhen](partner/noordhen/) | Plataforma de operações personalizada da Noordhen Brasil (parceiro de suporte) | [docs do repo ↗](https://github.com/ogs-tech/noordhen/tree/main/docs) |
 
-### ⚙️ [OGS Engine](engine/) — *a sala de máquinas*
-| Engine | O que é | Repo |
-|---|---|---|
-| [Press](engine/press/) | Core do CMS (scaffolder `@nis/create`) | [studio-press-cli ↗](https://github.com/ogs-tech/studio-press-cli) |
-| [Agent AI](engine/agent-ai/) | Core de IA que move o Royale IQ | [royale-agent-ai-app ↗](https://github.com/ogs-tech/royale-agent-ai-app) |
-| [Superset AI](engine/superset-ai/) | Apps desktop internos de tooling do Claude | [superset-ai-app ↗](https://github.com/ogs-tech/superset-ai-app) |
+### Ferramentas em todas as verticais
+- **Catálogo** — veja preços, monte seu pedido e envie o resumo pelo WhatsApp ([useogs.com/catalog](https://useogs.com/catalog)).
+- **Console** — acompanhe sites e pedidos, da ideia à entrega ([console.useogs.com](https://console.useogs.com)).
+- **AIR IDE** — a IDE feita para trabalhar com IA desde a base. Código aberto ([ogs-tech/air-ide](https://github.com/ogs-tech/air-ide)).
 
 ---
 
 ## Planejamento & quadros
 
-O planejamento do dia a dia roda no **Trello**. Dois quadros espelham o guarda-chuva de marca:
+O planejamento do dia a dia roda no **Trello**. Dois quadros acompanham o trabalho (os nomes dos quadros foram mantidos):
 
 | Quadro | Escopo |
 |---|---|
-| [OGS Tech HQ](https://trello.com/b/JpvCIoWc/ogs-tech-hq) | Toda a organização — marcas, GTM, operações |
+| [OGS Tech HQ](https://trello.com/b/JpvCIoWc/ogs-tech-hq) | Toda a organização — verticais, GTM, operações |
 | [OGS Tech Engine](https://trello.com/b/3lPid3OR/ogs-tech-engine) | A sala de máquinas — engenharia & execução de produto |
 
 > O acesso é restrito ao time OGS. Esses quadros são a fonte da verdade do *trabalho em
@@ -84,8 +94,8 @@ O planejamento do dia a dia roda no **Trello**. Dois quadros espelham o guarda-c
 ## Convenções para quem contribui
 
 - **Idioma:** inglês. (As versões `README.pt-BR.md` traduzem os hubs principais.)
-- **Uma casa por codebase:** um repo é documentado uma vez sob sua marca principal. A Engine guarda
-  o enquadramento *técnico*; o Studio guarda o de *produto / go-to-market* e faz cross-link.
+- **Uma casa por codebase:** um repo é documentado uma vez sob sua vertical principal. A Community guarda
+  o enquadramento *técnico / aberto*; a Enterprise guarda o de *produto / go-to-market* e faz cross-link.
 - **Aponte, não duplique:** os docs detalhados vivem em cada repo — a página de produto aqui
   aponta para eles, não os copia.
 - **Só Markdown:** sem build, sem dependências (veja [CLAUDE.md](../CLAUDE.md)).

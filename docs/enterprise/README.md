@@ -1,11 +1,11 @@
-# OGS Studio
+# Enterprise
 
 <!-- nav -->
-[Docs](../) › OGS Studio
+[Docs](../) › Enterprise
 
-> **Scalable · packages & sells** — `useogs.com/studio`
+> **Hire it ready** — packaged products that already run, with support
 
-Studio takes what [OGS Engine](../engine/) builds, **packages it as a product, and sells it**.
+Enterprise takes what [Community](../community/) builds open, **packages it as a product, and sells it** — faster and cheaper than a project from zero.
 
 | Offer | What it is | Audience |
 |---|---|---|
@@ -18,7 +18,7 @@ Studio takes what [OGS Engine](../engine/) builds, **packages it as a product, a
 
 | Door | Audience | Model | Docs |
 |---|---|---|---|
-| Open Source | developers | free, self-host | [press/](press/) → [engine](../engine/press/) |
+| Open Source | developers | free, self-host | [press/](press/) → [community](../community/press/) |
 | Cloud | agencies | managed, paid | [press-cloud/](press-cloud/) |
 | Co. | SMBs | done-for-you | [co/](co/) |
 

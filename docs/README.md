@@ -5,14 +5,14 @@
 > **Technology that takes your business further.** · *Your business. Further. Future-Ready.*
 
 This is the organization-wide documentation hub for **OGS tech** (Odenir Gomes Solutions).
-It is organized around the **brand umbrella** — how the business packages, sells, and operates.
+It is organized around the **three verticals** — how people work with OGS: use and contribute, hire it ready, or build together.
 Detailed product docs live in each repository; this hub frames them and links out.
 
-- **Brand-first:** docs are grouped by brand (Partners, Studio, Engine), not by folder.
+- **Vertical-first:** docs are grouped by vertical (Community, Enterprise, Partner), not by folder.
 - **Link, don't duplicate:** product docs (tutorials, how-to, reference, architecture) live in
   each repo. This hub frames each product and links out — it does **not** copy them.
-- **Hub, not silo:** what lives here is genuinely org-wide — the brand umbrella, the
-  cross-brand explanation, and a one-page frame per product.
+- **Hub, not silo:** what lives here is genuinely org-wide — the verticals model, the
+  cross-vertical explanation, and a one-page frame per product.
 
 ---
 
@@ -21,59 +21,69 @@ Detailed product docs live in each repository; this hub frames them and links ou
 ```
 OGS tech (Odenir Gomes Solutions)
 │
-├── OGS Partners ........... premium · bespoke · high-margin · useogs.com/partners
-│     ├── Engineering ...... Alephee
-│     └── Support .......... Noordhen
+├── Community ... use and contribute · open tools you run yourself
+│     ├── Press (open-source door) ... CMS core, scaffolder
+│     ├── Agent AI ................... AI core
+│     └── Superset AI ................ Claude-tooling desktop apps
 │
-├── OGS Studio ............. scalable · packages & sells · useogs.com/studio
-│     ├── Press ............ Open Source (devs · self-host) / Cloud (agencies · managed)
-│     ├── Co. ............. IT services for Brazilian SMBs (done-for-you, runs the Press)
-│     └── Royale IQ ........ influencers niche · pro bono
+├── Enterprise .. hire it ready · packaged products with support
+│     ├── Press Cloud ... managed multi-tenant Press SaaS
+│     ├── Co. ........... done-for-you IT services for Brazilian SMBs (runs the Press)
+│     └── Royale IQ ..... influencers niche · pro bono
 │
-└── OGS Engine ............ the machine room · builds the technology
-      ├── Press ........... CMS core   → becomes OGS Studio Press
-      ├── Agent AI ........ AI core    → becomes the Royale IQ app
-      └── Superset AI ..... internal desktop tool (helps the team use Claude)
+├── Partner ..... build together · bespoke apps and support
+│     ├── Alephee ....... marketplace integration platform
+│     └── Noordhen ...... custom operations platform
+│
+└── Tools across all verticals
+      ├── Catalog ... prices and order builder (useogs.com/catalog)
+      ├── Console ... follow sites and orders (console.useogs.com)
+      └── AIR IDE ... the IDE built for AI, open source (ogs-tech/air-ide)
 ```
 
 See [Brand Architecture](explanation/brand-architecture.md) for the full picture and
-[How it connects](explanation/how-it-connects.md) for the flow between brands.
+[How it connects](explanation/how-it-connects.md) for the flow between verticals.
 For the brand *identity* — mission, values, logo, color, typography — see [Brand](brand/).
 
 ---
 
-## Navigate by brand
+## Navigate by vertical
 
-### 🤝 [OGS Partners](partners/) — *premium, bespoke*
+### ⚙️ [Community](community/) — *use and contribute*
+| Product | What it is | Repo |
+|---|---|---|
+| [Press](community/press/) | CMS core, open-source door (`@nis/create` scaffolder) | [studio-press-cli ↗](https://github.com/ogs-tech/studio-press-cli) |
+| [Agent AI](community/agent-ai/) | AI core powering Royale IQ | [royale-agent-ai-app ↗](https://github.com/ogs-tech/royale-agent-ai-app) |
+| [Superset AI](community/superset-ai/) | Claude-tooling desktop apps | [superset-ai-app ↗](https://github.com/ogs-tech/superset-ai-app) |
+
+### 🏭 [Enterprise](enterprise/) — *hire it ready*
 | Product | What it is | Docs |
 |---|---|---|
-| [Alephee](partners/alephee/) | Marketplace integration platform (engineering partner) | [repo docs ↗](https://github.com/ogs-tech/alephee/tree/main/docs) |
-| [Noordhen](partners/noordhen/) | Custom operations platform for Noordhen Brasil (support partner) | [repo docs ↗](https://github.com/ogs-tech/noordhen/tree/main/docs) |
+| [Press](enterprise/press/) | Content-site platform — three doors over one engine | [product](enterprise/press/) |
+| [Press Cloud](enterprise/press-cloud/) | Managed multi-tenant Press SaaS (the Cloud door) | [product](enterprise/press-cloud/) |
+| [Co.](enterprise/co/) | Done-for-you IT services for SMBs | [product](enterprise/co/) |
+| [Royale IQ](enterprise/royale-iq/) | AI coach for Clash Royale players (pro bono) | [product](enterprise/royale-iq/) |
 
-### 🏭 [OGS Studio](studio/) — *scalable, packaged*
+### 🤝 [Partner](partner/) — *build together*
 | Product | What it is | Docs |
 |---|---|---|
-| [Press](studio/press/) | Content-site platform — three doors over one engine | [product](studio/press/) |
-| [Press Cloud](studio/press-cloud/) | Managed multi-tenant Press SaaS (the Cloud door) | [product](studio/press-cloud/) |
-| [Co.](studio/co/) | Done-for-you IT services for SMBs | [product](studio/co/) |
-| [Royale IQ](studio/royale-iq/) | AI coach for Clash Royale players (pro bono) | [product](studio/royale-iq/) |
+| [Alephee](partner/alephee/) | Marketplace integration platform (engineering partner) | [repo docs ↗](https://github.com/ogs-tech/alephee/tree/main/docs) |
+| [Noordhen](partner/noordhen/) | Custom operations platform for Noordhen Brasil (support partner) | [repo docs ↗](https://github.com/ogs-tech/noordhen/tree/main/docs) |
 
-### ⚙️ [OGS Engine](engine/) — *the machine room*
-| Engine | What it is | Repo |
-|---|---|---|
-| [Press](engine/press/) | CMS core (`@nis/create` scaffolder) | [studio-press-cli ↗](https://github.com/ogs-tech/studio-press-cli) |
-| [Agent AI](engine/agent-ai/) | AI core powering Royale IQ | [royale-agent-ai-app ↗](https://github.com/ogs-tech/royale-agent-ai-app) |
-| [Superset AI](engine/superset-ai/) | Internal Claude-tooling desktop apps | [superset-ai-app ↗](https://github.com/ogs-tech/superset-ai-app) |
+### Tools across all verticals
+- **Catalog** — see prices, build your order and send the summary on WhatsApp ([useogs.com/catalog](https://useogs.com/catalog)).
+- **Console** — follow sites and orders, from idea to delivery ([console.useogs.com](https://console.useogs.com)).
+- **AIR IDE** — the IDE built to work with AI from the ground up. Open source ([ogs-tech/air-ide](https://github.com/ogs-tech/air-ide)).
 
 ---
 
 ## Planning & boards
 
-Day-to-day planning runs on **Trello**. Two boards mirror the brand umbrella:
+Day-to-day planning runs on **Trello**. Two boards track the work (board names are kept as-is):
 
 | Board | Scope |
 |---|---|
-| [OGS Tech HQ](https://trello.com/b/JpvCIoWc/ogs-tech-hq) | Organization-wide — brands, GTM, operations |
+| [OGS Tech HQ](https://trello.com/b/JpvCIoWc/ogs-tech-hq) | Organization-wide — verticals, GTM, operations |
 | [OGS Tech Engine](https://trello.com/b/3lPid3OR/ogs-tech-engine) | The machine room — engineering & product execution |
 
 > Access is restricted to the OGS team. These boards are the source of truth for *work in
@@ -84,8 +94,8 @@ Day-to-day planning runs on **Trello**. Two boards mirror the brand umbrella:
 ## Conventions for contributors
 
 - **Language:** English.
-- **One home per codebase:** a repo is documented once under its primary brand. Engine holds
-  the *technical* framing; Studio holds the *product / go-to-market* framing and cross-links.
+- **One home per codebase:** a repo is documented once under its primary vertical. Community holds
+  the *technical / open* framing; Enterprise holds the *product / go-to-market* framing and cross-links.
 - **Link, don't duplicate:** detailed docs live in each repo — the product page here links to
   them, it does not copy them.
 - **Markdown only:** no build step, no dependencies (see [CLAUDE.md](../CLAUDE.md)).

@@ -1,16 +1,16 @@
 # Alephee
 
 <!-- nav -->
-[Docs](../../) › [OGS Partners](../) › Alephee
+[Docs](../../) › [Partner](../) › Alephee
 
-> A **software engineering service** OGS provides under [OGS Partners](../) (Engineering):
+> A **software engineering service** OGS provides under [Partner](../) (Engineering):
 > building and maintaining **Alephee**, a marketplace integration platform.
 
 Alephee lets vendors and platforms connect to ecommerce marketplaces (Shopee, Bees, and others)
 through a standardized **adapter pattern**, abstracting vendor-specific complexity behind canonical,
 URN-based data models.
 
-- **Brand:** OGS Partners · Engineering *(service we provide)*
+- **Vertical:** Partner · Engineering *(service we provide)*
 - **Repository:** [`ogs-tech/alephee`](https://github.com/ogs-tech/alephee)
 - **Shape:** meta-repo of six independent git repos cloned side by side
 
@@ -23,8 +23,8 @@ duplicate them.
 - **Front-end docs:** [`alephee/ui-core/docs/`](https://github.com/ogs-tech/alephee/tree/main/ui-core/docs)
 - **Meta-repo guide:** [`alephee/CLAUDE.md`](https://github.com/ogs-tech/alephee/blob/main/CLAUDE.md)
 
-See [Brand Architecture](../../explanation/brand-architecture.md) for how Partners fits the umbrella.
+See [Brand Architecture](../../explanation/brand-architecture.md) for how Partner fits the umbrella.
 
 ---
 
-↑ [OGS Partners](../) · [Docs Hub](../../)
+↑ [Partner](../) · [Docs Hub](../../)

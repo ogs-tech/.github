@@ -15,7 +15,7 @@
 This section holds the **brand identity** of OGS tech (Odenir Gomes Solutions), distilled
 from the **Guia de Marca, Ed. 03**. It complements the
 [Brand Architecture](../explanation/brand-architecture.md) — which explains the *business* umbrella
-(Partners · Studio · Engine) — by covering the *identity*: who the company is and how the mark looks.
+(Community · Enterprise · Partner) — by covering the *identity*: who the company is and how the mark looks.
 
 > **Source:** [Guia de Marca, Ed. 03](https://dx05qx18l5va6.cloudfront.net/ogs-tech/brand/) — the
 > live brand book, published from the [`brand`](https://github.com/ogs-tech/brand) repository.
