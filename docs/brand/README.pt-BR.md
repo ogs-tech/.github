@@ -15,7 +15,7 @@
 Esta seção guarda a **identidade de marca** da OGS tech (Odenir Gomes Solutions), destilada do
 **Guia de Marca, Ed. 03**. Ela complementa a
 [Arquitetura de Marca](../explanation/brand-architecture.md) — que explica o guarda-chuva de *negócio*
-(Community · Enterprise · Partner) — cobrindo a *identidade*: quem é a empresa e como a marca se apresenta.
+(Partner · Ferramentas) — cobrindo a *identidade*: quem é a empresa e como a marca se apresenta.
 
 > **Fonte:** [Guia de Marca, Ed. 03](https://dx05qx18l5va6.cloudfront.net/ogs-tech/brand/) — o
 > brand book publicado, gerado do repositório [`brand`](https://github.com/ogs-tech/brand).

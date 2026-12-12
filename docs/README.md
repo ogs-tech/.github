@@ -5,14 +5,13 @@
 > **Technology that takes your business further.** · *Your business. Further. Future-Ready.*
 
 This is the organization-wide documentation hub for **OGS tech** (Odenir Gomes Solutions).
-It is organized around the **three verticals** — how people work with OGS: use and contribute, hire it ready, or build together.
-Detailed product docs live in each repository; this hub frames them and links out.
+It covers the two fronts of OGS: **Partner** projects and **Tools**.
+Detailed docs live in each repository; this hub frames them and links out.
 
-- **Vertical-first:** docs are grouped by vertical (Community, Enterprise, Partner), not by folder.
-- **Link, don't duplicate:** product docs (tutorials, how-to, reference, architecture) live in
-  each repo. This hub frames each product and links out — it does **not** copy them.
-- **Hub, not silo:** what lives here is genuinely org-wide — the verticals model, the
-  cross-vertical explanation, and a one-page frame per product.
+- **Link, don't duplicate:** project docs (tutorials, how-to, reference, architecture) live in
+  each repo. This hub frames each project and links out — it does **not** copy them.
+- **Hub, not silo:** what lives here is genuinely org-wide — the brand model and a one-page frame
+  per partner project.
 
 ---
 
@@ -21,56 +20,32 @@ Detailed product docs live in each repository; this hub frames them and links ou
 ```
 OGS tech (Odenir Gomes Solutions)
 │
-├── Community ... use and contribute · open tools you run yourself
-│     ├── Press (open-source door) ... CMS core, scaffolder
-│     ├── Agent AI ................... AI core
-│     └── Superset AI ................ Claude-tooling desktop apps
-│
-├── Enterprise .. hire it ready · packaged products with support
-│     ├── Press Cloud ... managed multi-tenant Press SaaS
-│     ├── Co. ........... done-for-you IT services for Brazilian SMBs (runs the Press)
-│     └── Royale IQ ..... influencers niche · pro bono
-│
 ├── Partner ..... build together · bespoke apps and support
-│     ├── Alephee ....... marketplace integration platform
-│     └── Noordhen ...... custom operations platform
+│     ├── Alephee .............. marketplace integration platform
+│     ├── Noordhen ............. custom operations platform
+│     └── Pilates Para Todos ... studio console
 │
-└── Tools across all verticals
+└── Tools
       ├── Catalog ... prices and order builder (useogs.com/catalog)
       ├── Console ... follow sites and orders (console.useogs.com)
       └── AIR IDE ... the IDE built for AI, open source (ogs-tech/air-ide)
 ```
 
-See [Brand Architecture](explanation/brand-architecture.md) for the full picture and
-[How it connects](explanation/how-it-connects.md) for the flow between verticals.
+See [Brand Architecture](explanation/brand-architecture.md) for the full picture.
 For the brand *identity* — mission, values, logo, color, typography — see [Brand](brand/).
 
 ---
 
-## Navigate by vertical
-
-### ⚙️ [Community](community/) — *use and contribute*
-| Product | What it is | Repo |
-|---|---|---|
-| [Press](community/press/) | CMS core, open-source door (`@nis/create` scaffolder) | [studio-press-cli ↗](https://github.com/ogs-tech/studio-press-cli) |
-| [Agent AI](community/agent-ai/) | AI core powering Royale IQ | [royale-agent-ai-app ↗](https://github.com/ogs-tech/royale-agent-ai-app) |
-| [Superset AI](community/superset-ai/) | Claude-tooling desktop apps | [superset-ai-app ↗](https://github.com/ogs-tech/superset-ai-app) |
-
-### 🏭 [Enterprise](enterprise/) — *hire it ready*
-| Product | What it is | Docs |
-|---|---|---|
-| [Press](enterprise/press/) | Content-site platform — three doors over one engine | [product](enterprise/press/) |
-| [Press Cloud](enterprise/press-cloud/) | Managed multi-tenant Press SaaS (the Cloud door) | [product](enterprise/press-cloud/) |
-| [Co.](enterprise/co/) | Done-for-you IT services for SMBs | [product](enterprise/co/) |
-| [Royale IQ](enterprise/royale-iq/) | AI coach for Clash Royale players (pro bono) | [product](enterprise/royale-iq/) |
+## Navigate
 
 ### 🤝 [Partner](partner/) — *build together*
-| Product | What it is | Docs |
+| Project | What it is | Docs |
 |---|---|---|
 | [Alephee](partner/alephee/) | Marketplace integration platform (engineering partner) | [repo docs ↗](https://github.com/ogs-tech/alephee/tree/main/docs) |
 | [Noordhen](partner/noordhen/) | Custom operations platform for Noordhen Brasil (support partner) | [repo docs ↗](https://github.com/ogs-tech/noordhen/tree/main/docs) |
+| [Pilates Para Todos](partner/pilates-para-todos/) | Studio console (engineering partner) | [repo ↗](https://github.com/ogs-tech/pilates-para-todos-console) |
 
-### Tools across all verticals
+### 🧰 Tools
 - **Catalog** — see prices, build your order and send the summary on WhatsApp ([useogs.com/catalog](https://useogs.com/catalog)).
 - **Console** — follow sites and orders, from idea to delivery ([console.useogs.com](https://console.useogs.com)).
 - **AIR IDE** — the IDE built to work with AI from the ground up. Open source ([ogs-tech/air-ide](https://github.com/ogs-tech/air-ide)).
@@ -83,7 +58,7 @@ Day-to-day planning runs on **Trello**. Two boards track the work (board names a
 
 | Board | Scope |
 |---|---|
-| [OGS Tech HQ](https://trello.com/b/JpvCIoWc/ogs-tech-hq) | Organization-wide — verticals, GTM, operations |
+| [OGS Tech HQ](https://trello.com/b/JpvCIoWc/ogs-tech-hq) | Organization-wide — strategy, GTM, operations |
 | [OGS Tech Engine](https://trello.com/b/3lPid3OR/ogs-tech-engine) | The machine room — engineering & product execution |
 
 > Access is restricted to the OGS team. These boards are the source of truth for *work in
@@ -94,8 +69,7 @@ Day-to-day planning runs on **Trello**. Two boards track the work (board names a
 ## Conventions for contributors
 
 - **Language:** English.
-- **One home per codebase:** a repo is documented once under its primary vertical. Community holds
-  the *technical / open* framing; Enterprise holds the *product / go-to-market* framing and cross-links.
+- **One home per codebase:** a repo is documented once, in this hub, under Partner or Tools.
 - **Link, don't duplicate:** detailed docs live in each repo — the product page here links to
   them, it does not copy them.
 - **Markdown only:** no build step, no dependencies (see [CLAUDE.md](../CLAUDE.md)).

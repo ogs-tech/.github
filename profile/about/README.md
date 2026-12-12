@@ -36,14 +36,13 @@ Your business. Further. Future-Ready.
 
 ## Brand Umbrella
 
-OGS tech operates as a **brand umbrella**: three verticals, one underlying engineering, each a
-different way of working with OGS. Three tools (Catalog, Console and AIR IDE) cut across all of them.
+OGS tech operates as a **brand umbrella**: one engineering behind bespoke partner work and the
+tools that support it.
 
-| Vertical | Role | Goes to market as |
+| Front | What it is | Includes |
 |---|---|---|
-| ⚙️ **Community** | *use and contribute* | Open tools you install and run yourself (Press, Agent AI, Superset AI) |
-| 🏭 **Enterprise** | *hire it ready* | Packaged products with support (Press Cloud, Co., Royale IQ) |
-| 🤝 **Partner** | *build together* | Bespoke apps and support, hosted and maintained by OGS (Alephee, Noordhen) |
+| 🤝 **Partner** | *build together* — bespoke apps and support, hosted and maintained by OGS | Alephee, Noordhen, Pilates Para Todos |
+| 🧰 **Tools** | what OGS builds to sell, deliver and build | Catalog, Console, AIR IDE |
 
 ➡️ Full picture: [Brand Architecture — the OGS umbrella](https://github.com/ogs-tech/.github/blob/main/docs/explanation/brand-architecture.md)
 

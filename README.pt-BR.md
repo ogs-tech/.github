@@ -6,30 +6,27 @@ Repositório especial da organização [OGS tech](https://useogs.com) no GitHub.
 
 ## Conteúdo
 
-- [`docs/`](docs/) — **hub de documentação de toda a organização** (guarda-chuva de marca + Diátaxis por produto)
+- [`docs/`](docs/) — **hub de documentação de toda a organização** (projetos Partner e ferramentas)
 - [`profile/README.md`](profile/README.md) — perfil público da organização, exibido na página da org no GitHub
 - [`profile/about/README.md`](profile/about/README.md) — missão, visão, valores, slogan e organograma da empresa
 
 ## Documentação
 
-O hub [`docs/`](docs/) documenta cada serviço e produto ativo, organizado pelas **três
-verticais** (Community · Enterprise · Partner), com os quadrantes [Diátaxis](https://diataxis.fr)
-dentro de cada produto. Comece por [`docs/README.pt-BR.md`](docs/README.pt-BR.md) ou vá direto à
-[arquitetura de marca](docs/explanation/brand-architecture.md). Projetos legados não são documentados.
+O hub [`docs/`](docs/) enquadra cada projeto e ferramenta ativos. Comece por
+[`docs/README.pt-BR.md`](docs/README.pt-BR.md) ou vá direto à
+[arquitetura de marca](docs/explanation/brand-architecture.md). Projetos inativos não são documentados.
 
 ## Projetos
 
-### Alephee
+### Partner
 - [alephee](https://github.com/ogs-tech/alephee)
-
-### Noordhen
 - [noordhen](https://github.com/ogs-tech/noordhen)
+- [pilates-para-todos-console](https://github.com/ogs-tech/pilates-para-todos-console)
 
-### Internos
-- [studio-press-cli](https://github.com/ogs-tech/studio-press-cli)
-- [studio-press-cloud](https://github.com/ogs-tech/studio-press-cloud)
-- [royale-agent-ai-app](https://github.com/ogs-tech/royale-agent-ai-app)
-- [superset-ai-app](https://github.com/ogs-tech/superset-ai-app)
+### Ferramentas
+- Catálogo — [useogs.com/catalog](https://useogs.com/catalog)
+- [ogs-console](https://github.com/ogs-tech/ogs-console)
+- [air-ide](https://github.com/ogs-tech/air-ide)
 
 ## Saiba mais
 

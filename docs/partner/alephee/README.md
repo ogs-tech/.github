@@ -10,7 +10,7 @@ Alephee lets vendors and platforms connect to ecommerce marketplaces (Shopee, Be
 through a standardized **adapter pattern**, abstracting vendor-specific complexity behind canonical,
 URN-based data models.
 
-- **Vertical:** Partner · Engineering *(service we provide)*
+- **Front:** Partner · Engineering *(service we provide)*
 - **Repository:** [`ogs-tech/alephee`](https://github.com/ogs-tech/alephee)
 - **Shape:** meta-repo of six independent git repos cloned side by side
 
