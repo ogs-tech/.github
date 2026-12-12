@@ -9,7 +9,7 @@ A bespoke digital platform and service ecosystem for **Noordhen Brasil** (a 25+ 
 products supplier): operations, scheduling, documents, and team communication, across two parallel
 environments — **Production** and **CProd** (a secondary instance).
 
-- **Vertical:** Partner · Support
+- **Front:** Partner · Support
 - **Repository:** [`ogs-tech/noordhen`](https://github.com/ogs-tech/noordhen)
 
 ## Documentation

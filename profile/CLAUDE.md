@@ -17,8 +17,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 | Project | Status |
 |---|---|
-| Royale Agent App | Active — AI-powered couch agent app for Clash Royale |
-| Noordhen | Active — custom operations platform developed by OGS tech for Noordhen Brasil |
+| Alephee | Active — Partner |
+| Noordhen | Active — Partner |
+| Pilates Para Todos | Active — Partner |
+| Catalog, Console, AIR IDE | Active — Tools |
 
 ## Editing Rules
 

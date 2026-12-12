@@ -23,30 +23,8 @@ medium businesses grow on technology that actually holds up.
 
 ## What we build
 
-Three verticals, one engineering. Pick how you want to work with OGS — the
-same engineering backs all three, and the tools work in any of them.
-
-### ⚙️ Community — *use and contribute*
-
-Open tools you install and run yourself. Code in plain sight, no contract.
-For people who code and want autonomy. OGS builds its own tooling, which is why
-delivery is fast without being improvised: much of the foundation is already
-written, tested and open.
-
-| Project | |
-|---|---|
-| [**Press**](https://github.com/ogs-tech/press) | A CLI for content-driven sites on **Strapi 5 + Next.js**, where the whole stack ships as a versioned, updatable dependency — you own a thin config layer, `press` materializes the rest |
-| [**AI Companion**](https://github.com/ogs-tech/ai-companion) | Desktop app that centralizes AI customizations — skills, agent profiles, global instructions, commands — in Markdown + YAML and syncs them to **Claude Code** |
-
-### 🏭 Enterprise — *hire it ready*
-
-Packaged products that already exist and already run, with support. You buy a
-tested solution instead of funding a project from zero. For companies that want
-results now.
-
-| Project | |
-|---|---|
-| **Royale IQ** | AI coach for Clash Royale players, powered by Agent AI · `private` |
+One engineering, two fronts: bespoke work we build together with partners, and
+the tools that carry it.
 
 ### 🤝 Partner — *build together*
 
@@ -58,8 +36,9 @@ after delivery. For those who need something that is only theirs.
 |---|---|
 | **Alephee** | Marketplace integration platform — core services, vendor SDK and adapters, QA automation · `private` |
 | **Noordhen** | Custom operations platform for Noordhen Brasil, plus ongoing support · `private` |
+| **Pilates Para Todos** | Studio console — patient records and monthly billing over WhatsApp · `private` |
 
-### Tools across all verticals
+### 🧰 Tools
 
 - **Catalog** — see prices, build your order and send the summary on WhatsApp ([useogs.com/catalog](https://useogs.com/catalog)).
 - **Console** — follow sites and orders, from idea to delivery ([console.useogs.com](https://console.useogs.com)).
@@ -68,7 +47,7 @@ after delivery. For those who need something that is only theirs.
 > Entries marked `private` are client or pre-release work. The repositories are
 > closed, so the names carry no link rather than pointing at a 404.
 
-📚 Documentation hub: [all products, organized by vertical](https://github.com/ogs-tech/.github/blob/main/docs/)
+📚 Documentation hub: [partner projects and tools](https://github.com/ogs-tech/.github/blob/main/docs/)
 ➡️ Brand architecture: [how the umbrella fits together](https://github.com/ogs-tech/.github/blob/main/docs/explanation/brand-architecture.md)
 
 ---

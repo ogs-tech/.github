@@ -36,14 +36,13 @@ Your business. Further. Future-Ready.
 
 ## Guarda-chuva de Marca
 
-A OGS tech opera como um **guarda-chuva de marca**: três verticais, uma engenharia por baixo, cada uma
-uma forma diferente de trabalhar com a OGS. Três ferramentas (Catálogo, Console e AIR IDE) valem para todas.
+A OGS tech opera como um **guarda-chuva de marca**: uma engenharia por trás do trabalho sob medida
+com parceiros e das ferramentas que o sustentam.
 
-| Vertical | Papel | Vai ao mercado como |
+| Frente | O que é | Inclui |
 |---|---|---|
-| ⚙️ **Community** | *use e contribua* | Ferramentas abertas que você instala e roda por conta própria (Press, Agent AI, Superset AI) |
-| 🏭 **Enterprise** | *contrate pronto* | Produtos empacotados, com suporte (Press Cloud, Co., Royale IQ) |
-| 🤝 **Partner** | *construa junto* | Apps e suporte sob medida, hospedados e mantidos pela OGS (Alephee, Noordhen) |
+| 🤝 **Partner** | *construa junto* — apps e suporte sob medida, hospedados e mantidos pela OGS | Alephee, Noordhen, Pilates Para Todos |
+| 🧰 **Ferramentas** | o que a OGS constrói para vender, entregar e desenvolver | Catálogo, Console, AIR IDE |
 
 ➡️ Quadro completo: [Arquitetura de Marca — o guarda-chuva OGS](https://github.com/ogs-tech/.github/blob/main/docs/explanation/brand-architecture.md)
 
